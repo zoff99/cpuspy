@@ -8,6 +8,9 @@ as well as the current kernel information.
 [![Liberapay](https://img.shields.io/liberapay/goal/zoff.svg?logo=liberapay)](https://liberapay.com/zoff/donate)
 &nbsp;[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/zoff99/cpuspy)
 
+<a href="https://f-droid.org/app/com.zoffcc.applications.toloshare"><img src="https://raw.githubusercontent.com/zoff99/ToLoShare/master/images/f-droid.png" width="200"></a>
+
+
 ### Automated Screenshots
 
 <img src="https://github.com/zoff99/cpuspy/releases/download/nightly/info_screen01_33.png" height="300"></a>
